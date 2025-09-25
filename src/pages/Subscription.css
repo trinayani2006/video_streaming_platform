@@ -1,0 +1,95 @@
+/* Main container */
+.subscription-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #1e1e1e;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Heading */
+.subscription-container h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+/* Payment method buttons */
+.payment-methods {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.payment-methods button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 12px;
+  background-color: #444;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-methods button.active,
+.payment-methods button:hover {
+  background-color: #e50914;
+}
+
+/* Payment form */
+.payment-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-form input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background-color: #222;
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* Subscribe button */
+.subscribe-button {
+  width: 100%;
+  padding: 15px;
+  background-color: #e50914;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.subscribe-button:hover {
+  background-color: #f6121d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .payment-methods {
+    flex-direction: column;
+  }
+
+  .payment-methods button {
+    margin: 5px 0;
+  }
+}

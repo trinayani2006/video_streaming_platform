@@ -1,0 +1,58 @@
+/* About container */
+.about-container {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 60px 40px;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 90%;
+  margin: 50px auto; /* Centers container horizontally and adds top/bottom spacing */
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  line-height: 1.6;
+}
+
+/* Heading */
+.about-container h1 {
+  font-size: 2.8rem;
+  margin-bottom: 25px;
+  color: #e50914;
+  font-weight: 700;
+}
+
+/* Paragraphs */
+.about-container p {
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+/* Lists */
+.about-container ul {
+  list-style-type: disc;
+  margin: 0 auto 20px auto;
+  padding-left: 25px;
+  text-align: left; /* keep list left-aligned for readability */
+}
+
+.about-container ul li {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+  color: #ccc;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 40px 25px;
+  }
+
+  .about-container h1 {
+    font-size: 2rem;
+  }
+
+  .about-container p,
+  .about-container ul li {
+    font-size: 1rem;
+  }
+}
